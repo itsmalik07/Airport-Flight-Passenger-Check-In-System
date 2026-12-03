@@ -1,0 +1,20 @@
+MARKS CHECKLIST - Smart Airport Flight & Passenger Check-In System
+===================================================================
+[ ] 1  (1.0)  6+ inputs ........................ main.py Section 4 (7 suggested)
+[ ] 2  (5.0)  Function 1  show_menu()            void, no parameters
+[ ]           Function 2  print_boarding_pass()  void, default parameter (gate="TBA")
+[ ]           Function 3  calculate_baggage()    fruitful, returns total_weight, excess_fee
+[ ]           Function 4  get_flight_status()    fruitful, no parameters
+[ ]           Lambda      airport_fee            anonymous function
+[ ] 3  (1.0)  Chained if/elif/else in TWO functions
+              -> print_boarding_pass (boarding group) + calculate_baggage (allowance)
+[ ] 4  (1.0)  for loop + break OR continue ..... calculate_baggage (loop over bags)
+[ ] 5  (1.0)  Package airport_system + module functions.py, imported, ALL called in main.py
+[ ] 6  (2.0)  List (checked_in_passengers) + Dictionary (flights), 4+ methods total
+[ ] 7  (1.0)  try/except ValueError ............ calculate_baggage
+[ ] 8  (1.0)  Regex for flight number .......... print_boarding_pass
+[ ] 9  (0.5)  Program runs, output is clear (run the 4 test cases in main.py)
+[ ] 10 (1.5)  Viva: every member can explain every line
+[ ]    Scenario_Draft.txt rewritten in your own words -> Scenario.docx
+[ ]    Jupyter file OR PDF included
+SUBMIT by 19-Dec-2026 on E-Learning (20% deducted per late day).

@@ -1,0 +1,43 @@
+SCENARIO DRAFT (copy into Word as Scenario.docx and rewrite in YOUR OWN words)
+==============================================================================
+Title: Smart Airport Flight & Passenger Check-In System
+
+1. BACKGROUND / PROBLEM
+   Airport check-in counters are slow when staff calculate baggage fees, check
+   flight details and write boarding information by hand. This system automates
+   the check-in for one passenger at a time.
+
+2. USERS
+   Check-in staff (or passengers at a self-service kiosk).
+
+3. INPUTS (7)
+   1. Passenger name
+   2. Email address
+   3. Flight number (e.g. WY123)
+   4. Travel class (E = Economy, B = Business, F = First)
+   5. Number of checked bags
+   6. Weight of each bag (kg)
+   7. Passenger age
+
+4. WHAT THE SYSTEM DOES
+   - Shows a welcome menu
+   - Validates the flight number (regular expression)
+   - Looks up destination and gate from a flights dictionary
+   - Calculates total baggage weight and excess-baggage fee
+   - Decides boarding group by travel class
+   - Prints a boarding pass and stores the passenger in a checked-in list
+   - Shows flight status (how many passengers have checked in)
+
+5. FUNCTIONS (fill in your final names)
+   - show_menu()                         void, no parameters
+   - print_boarding_pass(...)            void, default parameter
+   - calculate_baggage(...)              fruitful, multiple return
+   - get_flight_status()                 fruitful, no parameters
+   - lambda for airport service fee / kg to lb conversion
+
+6. DATA STORED
+   - List: checked_in_passengers
+   - Dictionary: flights (flight number -> destination, gate, status)
+
+7. GROUP MEMBERS AND CONTRIBUTIONS
+   (write who did what; contributions must be equal)
